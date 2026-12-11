@@ -1,4 +1,6 @@
-let num = 153;
+const prompt = require("prompt-sync")();
+
+let num = Number(prompt("Enter a number: "));
 let temp = num;
 let sum = 0;
 
